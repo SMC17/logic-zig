@@ -3,8 +3,7 @@ message: "If you use this software, please cite it as below."
 title: "logic-zig"
 type: software
 authors:
-  - family-names: Collins
-    given-names: Sean
+  - name: SMC17
 repository-code: "https://github.com/SMC17/logic-zig"
 url: "https://github.com/SMC17/logic-zig"
 abstract: >-
